@@ -1,8 +1,8 @@
-# Auction WTP Elicitation Simulation
+# Auction Elicitation Simulation
 
 Monte Carlo simulation and econometric analysis of willingness-to-pay (WTP) elicitation across four auction formats.
 ## Requirements
-- Install the required R packages before running the scripts:
+- Install the required R packages:
 
 ```r
 install.packages(c("car", "sandwich"))
