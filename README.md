@@ -1,4 +1,4 @@
-# Auction-Elicitation-Simulation
+# Auction WTP Elicitation Simulation
 
 Monte Carlo simulation and econometric analysis of willingness-to-pay (WTP) elicitation across four auction formats.
 ## Requirements
