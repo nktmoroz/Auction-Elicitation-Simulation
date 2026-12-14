@@ -1,6 +1,6 @@
 #0. Packages and Libraries **Must be run before any other section*----
 library(ggplot2)
-# 1. Regression plot----
+#1. Regression plot----
 mechs <- c("Vickrey", "English", "Dutch", "FPSB")
 dummies <- c("is_vickrey", "is_english", "is_dutch", "is_fpsb")
 inters <- c("is_vickrey:w_star", "is_english:w_star", "is_dutch:w_star", "is_fpsb:w_star")
