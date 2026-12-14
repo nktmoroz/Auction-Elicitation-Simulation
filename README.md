@@ -13,7 +13,7 @@ To what extent can differing auction mechanisms elicit bidders' true willingness
 ## Methods
 - Data simulated by R Monte Carlo simulation drawing WTP and behavioral parameters from given distributions. 1,000 cohorts of 25 bidders participate in each auction format: English, Dutch, Vickrey and first-price sealed-bid (FPSB)
 
-- Joint Wald tests compare formats against each other and a perfect elicitation model where winner WTP and bid are equivalent (W\* \= B\*). 
+- Joint Wald tests compare formats against a perfect elicitation model where winner WTP and bid are equivalent (W\* \= B\*). 
 
 ## Conclusions
 - Vickrey auctions are the preferred method for WTP elicitation. Second-price payout rules eliminate incentives to bid shade while sealed-bid rules prevent behavioral distortions.
