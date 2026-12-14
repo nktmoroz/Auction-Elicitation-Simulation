@@ -1,16 +1,25 @@
 # Auction-Elicitation-Simulation
-R Monte Carlo simulation and econometric analysis examining willingness-to-pay (WTP) elicitation across **English**, **Dutch**, **Vickrey**, and **First-Price Sealed-Bid (FPSB)** auction mechanisms relative to a truthful bidding benchmark ($B^* = W^*$).
 
-## Repository Contents
-
-- **R simulation script** — Generates $1{,}000$ cohorts of $25$ bidders (`set.seed(3860)`), evaluates English, Dutch, Vickrey, and FPSB formats using a shared `bid_max` rule and `init_params()` zeroing of inactive parameters, and saves `data/sim_results.rds` ($N = 4{,}000$ auction winners).
-- **R econometric & plotting script** — Estimates the pooled specification with cluster-robust standard errors and Wald tests, compares error metrics, and generates plots (`regression.png`, `residual.png`) displaying each mechanism alongside the dashed $B^* = W^*$ benchmark.
-- `data/sim_results.rds` — Simulated winner-level auction output.
-- `regression.png` — Winning bid ($B^*$) against winner willingness to pay ($W^*$) across auction formats and the $B^* = W^*$ benchmark.
-- `residual.png` — Residual diagnostics across auction formats.
-- **LaTeX manuscript (`.tex`)** — Paper covering mechanism theory, simulation setup, econometric specification, results, and conclusions.
-- `.gitignore` — Ignores R/RStudio temporary files, LaTeX build artifacts, and OS/editor clutter.
+Monte Carlo simulation and econometric analysis of willingness-to-pay (WTP) elicitation across four auction formats.
 
 ## Reproduction Workflow
+- Full workflow can be executed by running [run_all.R](run_all.R).
 
-1. Run the R simulation script to produce `data/sim_results.rds`:
+- Individual scripts can be found in [R](R/).
+
+## Research Question
+To what extent can differing auction mechanisms elicit bidders' true willingness to pay?
+
+## Methods
+-Data simulated for R Monte Carlo simulation drawing WTP and behavioral parameters from given distributions. 1,000 cohorts of 25 bidders participate in each auction format: English, Dutch, Vickrey and first-price sealed-bid(FPSB)
+
+-Joint Wald tests compare formats against each other and a perfect elicitation model where WTP = Bid. 
+
+## Conclusions
+-Vickrey auctions are the preferred method for WTP elicitation. Second-price payout rules eliminate incentives to bid shade while sealed bid rules prevent behavioral distortions.
+
+-English auctions provide moderate elicitation with high error dispersion as sequential public bidding removes bid shading through a pseudo-second-price payout mechanism while creating several behavioral bidding distortions. 
+
+-Dutch auctions provide moderate elicitation with low error dispersion as first-price payout rule induced bid shading is offset by bidding anxiety caused by clock pressure.
+
+-First-price sealed-bid auctions are a poor choice as bid shading is unchecked by any behavioral distortions due to sealed-bid rules.
