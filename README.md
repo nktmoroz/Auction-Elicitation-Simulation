@@ -11,7 +11,7 @@ Monte Carlo simulation and econometric analysis of willingness-to-pay (WTP) elic
 To what extent can differing auction mechanisms elicit bidders' true willingness to pay?
 
 ## Methods
-- Data simulated by R Monte Carlo simulation drawing WTP and behavioral parameters from given distributions. 1,000 cohorts of 25 bidders participate in each auction format: English, Dutch, Vickrey and first-price sealed-bid (FPSB)
+- Data simulated by R Monte Carlo simulation drawing WTP and behavioral parameters from given distributions. 1,000 cohorts of 25 bidders participate in each auction format: English, Dutch, Vickrey and first-price sealed-bid (FPSB).
 
 - Joint Wald tests compare formats against a perfect elicitation model where winner WTP and bid are equivalent (W\* \= B\*). 
 
