@@ -5,13 +5,13 @@ Monte Carlo simulation and econometric analysis of willingness-to-pay (WTP) elic
 - Install the required R packages:
 
 ```r
-install.packages(c("car", "sandwich"))
+install.packages(c("car", "sandwich", "lmtest", "ggplot2"))
 ```
 
 ## Reproduction Workflow
 - Full workflow can be executed by running [run_all.R](run_all.R).
 
-- Individual scripts can be found in [R](R/).
+- Individual scripts can be found in [R](R/). Project was created in RStudio IDE.
 
 ## Research Question
 To what extent can differing auction mechanisms elicit bidders' true willingness to pay?
